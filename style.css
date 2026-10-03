@@ -1,8 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
-
 body {
   margin: 0;
   padding: 0;
+}
+
+#logo {
+    position: fixed;
+    width: 11vw;
+    bottom: 0%;
+    right: 0%;
 }
 
 #navbar {
@@ -21,23 +26,22 @@ body {
     height: 6vw;
     margin: 0;
     padding: 0;
-    display: inline block;
+    display: inline-block;
 }
 
 #navbar a {
-    margin-top: 1.8vw;
-    margin-bottom: 1.8vw;
+    margin-top: min(1.5vw, 20px);
+    margin-bottom: min(1.5vw, 20px);
     padding: 0;
 
     text-decoration: none;
     font-family: Arial;
-    font-size: min(2vw, 20px);
+    font-size: min(1.5vw, 20px);
     color: #4D2A00;
 
     display: inline block;
     position: relative;
     animation-duration: 2s;
-    transform: center;
 }
 
 #navbar a::before {
