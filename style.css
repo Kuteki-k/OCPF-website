@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#navbar {
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    gap: 3vw;
+    margin: 0;
+    padding: 0;
+    position: sticky;
+    background-color: #CC6F00;
+}
+
+#navbar img {
+    width: 6vw;
+    height: 6vw;
+    margin: 0;
+    padding: 0;
+    display: inline block;
+}
+
+#navbar a {
+    margin-top: 1.8vw;
+    margin-bottom: 1.8vw;
+    padding: 0;
+
+    text-decoration: none;
+    font-family: Arial;
+    font-size: min(2vw, 20px);
+    color: #4D2A00;
+
+    display: inline block;
+    position: relative;
+    animation-duration: 2s;
+    transform: center;
+}
+
+#navbar a::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #F9E6A8;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+
+#navbar a:hover {
+    animation: button-ani;
+    animation-duration: 0.3s;
+    color: #F9E6A8;
+}
+
+@keyframes button-ani {
+  from {color: #4D2A00;}
+  to {color: #F9E6A8;}
+}
+
+#navbar a:hover::before {
+  transform: scaleX(1);
+}
