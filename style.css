@@ -1,47 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Loved+by+the+King&display=swap');
+
 body {
   margin: 0;
   padding: 0;
+  background-color: #2A2323;
 }
 
 #logo {
-    position: fixed;
-    width: 11vw;
-    bottom: 0%;
-    right: 0%;
+  margin-left: 5vw;
+  position: fixed;
+  width: min(11vw, 80px);
 }
 
 #navbar {
-    display: flex;
-    align-self: center;
-    justify-content: center;
-    gap: 3vw;
-    margin: 0;
-    padding: 0;
-    position: sticky;
-    background-color: #CC6F00;
+  display: flex;
+  align-self: center;
+  justify-content: center;
+  gap: 10vw;
+  margin: 0;
+  padding: 0;
+  position: sticky;
+  background-color: #ffffff00;
 }
 
 #navbar img {
-    width: 6vw;
-    height: 6vw;
-    margin: 0;
-    padding: 0;
-    display: inline-block;
+  width: 6vw;
+  height: 6vw;
+  margin: 0;
+  padding: 0;
+  display: inline-block;
 }
 
 #navbar a {
-    margin-top: min(1.5vw, 20px);
-    margin-bottom: min(1.5vw, 20px);
-    padding: 0;
+  margin-top: min(3vw, 30px);
+  margin-bottom: min(3vw, 30px);
+  padding: 0;
 
-    text-decoration: none;
-    font-family: Arial;
-    font-size: min(1.5vw, 20px);
-    color: #4D2A00;
+  text-decoration: none;
+  font-family: Geist;
+  font-size: min(1.5vw, 20px);
+  color: #C5B2B2;
 
-    display: inline block;
-    position: relative;
-    animation-duration: 2s;
+  display: inline block;
+  position: relative;
 }
 
 #navbar a::before {
@@ -49,26 +51,71 @@ body {
   position: absolute;
   display: block;
   width: 100%;
-  height: 2px;
+  height: 0.1vw;
   bottom: 0;
   left: 0;
-  background-color: #F9E6A8;
+  background-color: #C5B2B2;
   transform: scaleX(0);
   transition: transform 0.3s ease;
 }
 
 
 #navbar a:hover {
-    animation: button-ani;
-    animation-duration: 0.3s;
-    color: #F9E6A8;
-}
-
-@keyframes button-ani {
-  from {color: #4D2A00;}
-  to {color: #F9E6A8;}
+  animation: button-ani;
+  animation-duration: 0.3s;
+  color: #F5F5F5;
 }
 
 #navbar a:hover::before {
+  background-color: #F5F5F5;
   transform: scaleX(1);
+}
+
+@keyframes button-ani {
+  from {color: #C5B2B2;}
+  to {color: #F5F5F5;}
+}
+
+#despre {
+  margin-top: 10vw;
+  margin-left: 5vw; 
+  margin-right: 5vw;
+  display:flex;
+  gap: 5vw;
+}
+
+#text-despre {
+  border: 1px solid red;
+  align-self: center;
+  margin: 0;
+  height: 30vw;
+  width: 45vw;
+  max-width: 500px; 
+  max-height: 333px;
+}
+
+#text-despre h1 {
+  font-family: "Loved by the King", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 6vw;
+  margin-bottom: 0vw;
+  margin-top: 0;
+  color: #E6BCBC;
+}
+
+#text-despre p {
+  color: #C5B2B2;
+  font-family: Geist;
+  font-size: 1.4vw;
+  margin-top: 0vw;
+}
+
+#despre img {
+  align-self: center;
+  margin: 0;
+  height: 30vw; 
+  width: 45vw; 
+  max-width: 500px; 
+  max-height: 333px;
 }
