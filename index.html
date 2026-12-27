@@ -1,25 +1,85 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>OCPF</title>
-</head>
-<body>
-    <img src="ocpf2-logo.png", id="logo"></img>
-    <div id="navbar"> 
-        <a href="#">DESPRE</a>
-        <a href="#">CONTACT</a>
-        <a href="#">DONEAZA</a>
-    </div>
-    <div id="despre">
-        <div id="text-despre">
-            <h1>Cine suntem noi?</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea 
-            commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <img href="#" class="logo" src="img/logo.png"></img>
+      <ul>
+        <li><a href="#s2">Proiecte</a></li>   
+        <li><a href="#s4">Contact</a></li>
+        <li><a href="#s4">Donează</a></li>
+        <li><a href="#">Alătură-te </a></li>
+      </ul>
+    </nav>
+
+    <div class="section" id="s1">
+        <div class="sectionText">
+            <h1>Cine suntem?</h1>
+            <p>Suntem mai mult decât o organizație non-guvernamentală. Avem ca scop sprijinirea copiilor, familiilor vulnerabile și comunităților în care accesul la resurse educaționale, sociale și emoționale este limitat.</p>
         </div>
-        <img src="placeholder-img.webp"> </img>
+        <img src="img/hero.jpeg">
     </div>
-</body>
+
+    <div class="section", id="s2">
+      <div class="sectionText">
+          <h1>Proiecte</h1>
+          <p>Mulțumită <button class="donateButton" href="#s4">donațiilor</button>, am reușit să realizăm mai multe proiecte, de la sprijinirea familiilor vulnerabile până la salvarea unui animal.</p>
+      </div>
+      <div id="project">
+        <img id="projectImg"></img>
+        <div id="leftButton">
+            <span data-text="&#9664"></span>
+        </div>
+        <div id="projectText">
+            <h1></h1>
+            <p></p>
+        </div>
+        <div id="rightButton">
+            <span data-text="&#9654"></span>
+        </div>
+        <div id="info">
+            <span data-text="i"></span>
+        </div>
+    </div>
+    </div>
+    
+
+    <div class="section" id="s3">
+        <div class="sectionText">
+            <h1>Înainte de OCPF...</h1>
+            <p>… , viitorii voluntari au activat ca grup de tineri, desfășurând activități de socializare, în Centre pentru persoane cu dizabilități din Râmnicu Vâlcea și Băbeni.  
+                În luna decembrie 2024, a fost organizat un teatru interactiv pentru copii, adaptat vârstelor și nevoilor beneficiarilor, cu scop educativ și recreativ.</p>
+        </div>
+        <img src="img/5.jpeg">
+    </div>
+
+    <div class="section" id="s4">
+        <a href="mailto:asociatiaocpf@gmail.com">asociatiaocpf@gmail.com</a>
+        <p id="iban">RO37 RNCB 0263 1820 5919 0001</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/asociatia.ocpf?srtk=eHhpa2hybWNhdzZu&utm_source=qr">
+            <img src="img/instagram-logo.png"></img>
+          </a>
+          <a href="https://www.facebook.com/share/1K4XTHW38c/?mibextid=wwXIfr">
+            <img src="img/facebook-logo.png"></img>
+          </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
 </html>
