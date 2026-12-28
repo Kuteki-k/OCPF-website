@@ -102,9 +102,17 @@ function copyIban() {
   alert("IBAN-ul a fost copiat in clipboard.");
 }
 
+function loadImages () {
+  for (let i = 0; i < projects.length; ++i) {
+    let img = new Image();
+    img.src = projects[i].img;
+  }
+}
+
 info.addEventListener("click", clickInfo);
 rightButton.addEventListener("click", clickRightButton);
 leftButton.addEventListener("click", clickLeftButton);
 ibanText.addEventListener("click", copyIban);
 
+loadImages();
 switchProject(0);
