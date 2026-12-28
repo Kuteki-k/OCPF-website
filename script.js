@@ -63,9 +63,6 @@ function switchProject(index) {
 }
 
 async function swipe(index) {
-  //  Preload image
-  let img = new Image();
-  img.src = projects[index].img;
   //  s
   const duration = 0.4;
   lock = true;
